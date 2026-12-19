@@ -1,0 +1,81 @@
+food,analyte,method,C,TR,letters
+Romanesche zucchini,Na,Steam,16,84,b
+Romanesche zucchini,Na,Microwave,24,126,c
+Romanesche zucchini,Na,Grill,19,97,a
+Romanesche zucchini,K,Steam,4974,93,a
+Romanesche zucchini,K,Microwave,5247,100,a
+Romanesche zucchini,K,Grill,6710,121,b
+Romanesche zucchini,Ca,Steam,240,82,b
+Romanesche zucchini,Ca,Microwave,283,98,a
+Romanesche zucchini,Ca,Grill,387,127,c
+Romanesche zucchini,Mg,Steam,428,99,a
+Romanesche zucchini,Mg,Microwave,451,105,a
+Romanesche zucchini,Mg,Grill,433,96,a
+Romanesche zucchini,P,Steam,865,98,a
+Romanesche zucchini,P,Microwave,922,106,a
+Romanesche zucchini,P,Grill,848,92,a
+Romanesche zucchini,Fe,Steam,6.7,118,ab
+Romanesche zucchini,Fe,Microwave,6.7,121,b
+Romanesche zucchini,Fe,Grill,5.5,95,a
+Romanesche zucchini,Zn,Steam,5.0,99,a
+Romanesche zucchini,Zn,Microwave,5.0,101,a
+Romanesche zucchini,Zn,Grill,4.9,94,a
+Romanesche zucchini,Mn,Steam,1.9,106,a
+Romanesche zucchini,Mn,Microwave,2.0,109,a
+Romanesche zucchini,Mn,Grill,2.0,106,a
+Dark green zucchini,Na,Steam,14,99,a
+Dark green zucchini,Na,Microwave,16,133,ab
+Dark green zucchini,Na,Grill,20,134,b
+Dark green zucchini,K,Steam,4070,92,a
+Dark green zucchini,K,Microwave,4103,108,a
+Dark green zucchini,K,Grill,4101,90,a
+Dark green zucchini,Ca,Steam,245,103,a
+Dark green zucchini,Ca,Microwave,258,125,a
+Dark green zucchini,Ca,Grill,244,99,a
+Dark green zucchini,Mg,Steam,360,96,a
+Dark green zucchini,Mg,Microwave,347,107,a
+Dark green zucchini,Mg,Grill,363,93,a
+Dark green zucchini,P,Steam,712,100,a
+Dark green zucchini,P,Microwave,688,112,a
+Dark green zucchini,P,Grill,701,95,a
+Dark green zucchini,Fe,Steam,8.9,104,a
+Dark green zucchini,Fe,Microwave,7.4,100,a
+Dark green zucchini,Fe,Grill,8.0,87,a
+Dark green zucchini,Zn,Steam,6.1,97,a
+Dark green zucchini,Zn,Microwave,5.8,108,a
+Dark green zucchini,Zn,Grill,5.9,90,a
+Dark green zucchini,Mn,Steam,4.1,76,b
+Dark green zucchini,Mn,Microwave,4.8,104,ab
+Dark green zucchini,Mn,Grill,4.2,77,b
+Eggplant,Na,Microwave,39,96,b
+Eggplant,Na,Grill,36,96,c
+Eggplant,K,Microwave,3095,101,a
+Eggplant,K,Grill,2977,105,a
+Eggplant,Ca,Microwave,228,96,a
+Eggplant,Ca,Grill,158,72,b
+Eggplant,Mg,Microwave,212,100,b
+Eggplant,Mg,Grill,209,107,b
+Eggplant,P,Microwave,321,101,b
+Eggplant,P,Grill,326,111,b
+Eggplant,Fe,Microwave,2.5,81,a
+Eggplant,Fe,Grill,2.8,101,a
+Eggplant,Zn,Microwave,2.0,117,b
+Eggplant,Zn,Grill,1.6,108,a
+Eggplant,Mn,Microwave,1.4,90,a
+Eggplant,Mn,Grill,1.6,113,b
+Potato,Na,Steam,8,67,b
+Potato,Na,Microwave,10,88,a
+Potato,K,Steam,2102,89,ab
+Potato,K,Microwave,2008,83,b
+Potato,Ca,Steam,31,78,b
+Potato,Ca,Microwave,33,80,b
+Potato,Mg,Steam,100,89,b
+Potato,Mg,Microwave,108,94,a
+Potato,P,Steam,222,101,a
+Potato,P,Microwave,196,87,b
+Potato,Fe,Steam,1.4,81,c
+Potato,Fe,Microwave,1.3,75,b
+Potato,Zn,Steam,1.22,83,b
+Potato,Zn,Microwave,1.17,77,b
+Potato,Mn,Steam,0.40,89,a
+Potato,Mn,Microwave,0.42,89,a

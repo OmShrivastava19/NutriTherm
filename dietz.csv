@@ -1,0 +1,16 @@
+food,analyte,method,C,TR
+Winged bean leaves,beta,Raw,3.1,100
+Winged bean leaves,beta,Boil,2.4,119
+Winged bean leaves,beta,Steam,2.7,83
+Lettuce,beta,Raw,2.3,100
+Lettuce,beta,Boil,1.1,47
+Lettuce,beta,Steam,2.3,104
+Carrot,alpha-carotene,Raw,5.2,100
+Carrot,alpha-carotene,Boil,3.7,64
+Carrot,alpha-carotene,Steam,5.8,139
+Carrot,beta,Raw,8.1,100
+Carrot,beta,Boil,5.3,60
+Carrot,beta,Steam,8.2,99
+Spinach,beta,Raw,1.5,100
+Spinach,beta,Boil,1.7,112
+Spinach,beta,Steam,3.2,132

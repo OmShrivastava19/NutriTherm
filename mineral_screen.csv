@@ -1,0 +1,13 @@
+study,food,analyte,first,second,dc,dt,untied,reversal,separated,first_letters,second_letters,C_disjoint,TR_test
+Lisciani,Dark green zucchini,Fe,Microwave,Grill,-0.6,13.0,True,True,-,a,a,False,Unavailable
+Lisciani,Dark green zucchini,K,Steam,Grill,-31.0,2.0,True,True,-,a,a,False,Unavailable
+Lisciani,Dark green zucchini,Mg,Steam,Microwave,13.0,-11.0,True,True,-,a,a,False,Unavailable
+Lisciani,Dark green zucchini,Mg,Steam,Grill,-3.0,3.0,True,True,-,a,a,False,Unavailable
+Lisciani,Dark green zucchini,Mg,Microwave,Grill,-16.0,14.0,True,True,-,a,a,False,Unavailable
+Lisciani,Dark green zucchini,P,Steam,Microwave,24.0,-12.0,True,True,-,a,a,False,Unavailable
+Lisciani,Dark green zucchini,P,Microwave,Grill,-13.0,17.0,True,True,-,a,a,False,Unavailable
+Lisciani,Dark green zucchini,Zn,Steam,Microwave,0.3,-11.0,True,True,-,a,a,False,Unavailable
+Lisciani,Dark green zucchini,Zn,Microwave,Grill,-0.1,18.0,True,True,-,a,a,False,Unavailable
+Lisciani,Eggplant,K,Microwave,Grill,118.0,-4.0,True,True,-,a,a,False,Unavailable
+Lisciani,Eggplant,Mg,Microwave,Grill,3.0,-7.0,True,True,-,b,b,False,Unavailable
+Lisciani,Romanesche zucchini,Mg,Steam,Grill,-5.0,3.0,True,True,-,a,a,False,Unavailable

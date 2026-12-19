@@ -1,0 +1,300 @@
+study,food,analyte,first,second,dc,dt,untied,reversal,separated
+Lee,Broccoli,C,Boiled,Blanched,-245.38,-36.01,True,False,CT
+Lee,Broccoli,C,Boiled,Steamed,-391.44,-58.36,True,False,CT
+Lee,Broccoli,C,Boiled,Microwaved,-466.11,-59.91,True,False,CT
+Lee,Broccoli,C,Blanched,Steamed,-146.06,-22.35,True,False,CT
+Lee,Broccoli,C,Blanched,Microwaved,-220.73,-23.9,True,False,CT
+Lee,Broccoli,C,Steamed,Microwaved,-74.67,-1.55,True,False,C
+Lee,Broccoli,K,Boiled,Blanched,-0.1,-9.92,True,False,neither
+Lee,Broccoli,K,Boiled,Steamed,-0.31,-24.19,True,False,neither
+Lee,Broccoli,K,Boiled,Microwaved,-0.12,-2.87,True,False,neither
+Lee,Broccoli,K,Blanched,Steamed,-0.21,-14.27,True,False,neither
+Lee,Broccoli,K,Blanched,Microwaved,-0.02,7.05,True,True,neither
+Lee,Broccoli,K,Steamed,Microwaved,0.19,21.32,True,False,neither
+Lee,Broccoli,alpha,Boiled,Blanched,-0.45,-3.23,True,False,neither
+Lee,Broccoli,alpha,Boiled,Steamed,1.19,5.34,True,False,neither
+Lee,Broccoli,alpha,Boiled,Microwaved,1.66,22.37,True,False,neither
+Lee,Broccoli,alpha,Blanched,Steamed,1.64,8.57,True,False,neither
+Lee,Broccoli,alpha,Blanched,Microwaved,2.11,25.6,True,False,neither
+Lee,Broccoli,alpha,Steamed,Microwaved,0.47,17.03,True,False,neither
+Lee,Broccoli,beta,Boiled,Blanched,0.32,11.17,True,False,neither
+Lee,Broccoli,beta,Boiled,Steamed,-0.38,-16.53,True,False,neither
+Lee,Broccoli,beta,Boiled,Microwaved,-0.69,-20.31,True,False,C
+Lee,Broccoli,beta,Blanched,Steamed,-0.7,-27.7,True,False,CT
+Lee,Broccoli,beta,Blanched,Microwaved,-1.01,-31.48,True,False,CT
+Lee,Broccoli,beta,Steamed,Microwaved,-0.31,-3.78,True,False,neither
+Lee,Carrot,C,Boiled,Blanched,24.47,-17.38,True,True,T
+Lee,Carrot,C,Boiled,Steamed,23.13,-15.18,True,True,CT
+Lee,Carrot,C,Boiled,Microwaved,-6.38,-36.69,True,False,CT
+Lee,Carrot,C,Blanched,Steamed,-1.34,2.2,True,True,neither
+Lee,Carrot,C,Blanched,Microwaved,-30.85,-19.31,True,False,CT
+Lee,Carrot,C,Steamed,Microwaved,-29.51,-21.51,True,False,CT
+Lee,Carrot,K,Boiled,Blanched,0.01,13.16,True,False,neither
+Lee,Carrot,K,Boiled,Steamed,0.0,15.15,False,False,neither
+Lee,Carrot,K,Boiled,Microwaved,-0.02,-0.33,True,False,C
+Lee,Carrot,K,Blanched,Steamed,-0.01,1.99,True,True,neither
+Lee,Carrot,K,Blanched,Microwaved,-0.03,-13.49,True,False,C
+Lee,Carrot,K,Steamed,Microwaved,-0.02,-15.48,True,False,C
+Lee,Carrot,alpha,Boiled,Blanched,-0.45,-14.8,True,False,neither
+Lee,Carrot,alpha,Boiled,Steamed,-0.94,-20.33,True,False,CT
+Lee,Carrot,alpha,Boiled,Microwaved,-2.51,-17.16,True,False,C
+Lee,Carrot,alpha,Blanched,Steamed,-0.49,-5.53,True,False,neither
+Lee,Carrot,alpha,Blanched,Microwaved,-2.06,-2.36,True,False,C
+Lee,Carrot,alpha,Steamed,Microwaved,-1.57,3.17,True,True,C
+Lee,Carrot,beta,Boiled,Blanched,-2.79,-10.93,True,False,T
+Lee,Carrot,beta,Boiled,Steamed,2.17,7.34,True,False,T
+Lee,Carrot,beta,Boiled,Microwaved,-4.43,6.56,True,True,CT
+Lee,Carrot,beta,Blanched,Steamed,4.96,18.27,True,False,CT
+Lee,Carrot,beta,Blanched,Microwaved,-1.64,17.49,True,True,T
+Lee,Carrot,beta,Steamed,Microwaved,-6.6,-0.78,True,False,C
+Lee,Chard,C,Boiled,Blanched,-124.58,-59.69,True,False,CT
+Lee,Chard,C,Boiled,Steamed,0.0,0.0,False,False,neither
+Lee,Chard,C,Boiled,Microwaved,-173.43,-67.64,True,False,CT
+Lee,Chard,C,Blanched,Steamed,124.58,59.69,True,False,CT
+Lee,Chard,C,Blanched,Microwaved,-48.85,-7.95,True,False,C
+Lee,Chard,C,Steamed,Microwaved,-173.43,-67.64,True,False,CT
+Lee,Chard,K,Boiled,Blanched,0.57,-0.5,True,True,C
+Lee,Chard,K,Boiled,Steamed,0.71,10.63,True,False,C
+Lee,Chard,K,Boiled,Microwaved,0.13,3.61,True,False,neither
+Lee,Chard,K,Blanched,Steamed,0.14,11.13,True,False,neither
+Lee,Chard,K,Blanched,Microwaved,-0.44,4.11,True,True,C
+Lee,Chard,K,Steamed,Microwaved,-0.58,-7.02,True,False,C
+Lee,Chard,alpha,Boiled,Blanched,7.77,22.21,True,False,CT
+Lee,Chard,alpha,Boiled,Steamed,8.5,32.4,True,False,CT
+Lee,Chard,alpha,Boiled,Microwaved,6.1,33.91,True,False,CT
+Lee,Chard,alpha,Blanched,Steamed,0.73,10.19,True,False,neither
+Lee,Chard,alpha,Blanched,Microwaved,-1.67,11.7,True,True,CT
+Lee,Chard,alpha,Steamed,Microwaved,-2.4,1.51,True,True,C
+Lee,Chard,beta,Boiled,Blanched,8.78,14.86,True,False,C
+Lee,Chard,beta,Boiled,Steamed,4.66,-1.15,True,True,C
+Lee,Chard,beta,Boiled,Microwaved,3.28,12.16,True,False,C
+Lee,Chard,beta,Blanched,Steamed,-4.12,-16.01,True,False,C
+Lee,Chard,beta,Blanched,Microwaved,-5.5,-2.7,True,False,C
+Lee,Chard,beta,Steamed,Microwaved,-1.38,13.31,True,True,neither
+Lee,Crown daisy,K,Boiled,Blanched,0.39,10.44,True,False,C
+Lee,Crown daisy,K,Boiled,Steamed,0.16,10.69,True,False,neither
+Lee,Crown daisy,K,Boiled,Microwaved,0.97,50.31,True,False,CT
+Lee,Crown daisy,K,Blanched,Steamed,-0.23,0.25,True,True,neither
+Lee,Crown daisy,K,Blanched,Microwaved,0.58,39.87,True,False,CT
+Lee,Crown daisy,K,Steamed,Microwaved,0.81,39.62,True,False,CT
+Lee,Crown daisy,alpha,Boiled,Blanched,1.25,-1.12,True,True,neither
+Lee,Crown daisy,alpha,Boiled,Steamed,-0.78,-10.71,True,False,neither
+Lee,Crown daisy,alpha,Boiled,Microwaved,2.06,17.66,True,False,C
+Lee,Crown daisy,alpha,Blanched,Steamed,-2.03,-9.59,True,False,C
+Lee,Crown daisy,alpha,Blanched,Microwaved,0.81,18.78,True,False,neither
+Lee,Crown daisy,alpha,Steamed,Microwaved,2.84,28.37,True,False,CT
+Lee,Crown daisy,beta,Boiled,Blanched,-1.72,-28.72,True,False,neither
+Lee,Crown daisy,beta,Boiled,Steamed,-4.33,-39.45,True,False,CT
+Lee,Crown daisy,beta,Boiled,Microwaved,-1.36,-25.96,True,False,neither
+Lee,Crown daisy,beta,Blanched,Steamed,-2.61,-10.73,True,False,C
+Lee,Crown daisy,beta,Blanched,Microwaved,0.36,2.76,True,False,neither
+Lee,Crown daisy,beta,Steamed,Microwaved,2.97,13.49,True,False,C
+Lee,Mallow,K,Boiled,Blanched,0.83,25.04,True,False,CT
+Lee,Mallow,K,Boiled,Steamed,0.34,12.42,True,False,neither
+Lee,Mallow,K,Boiled,Microwaved,0.97,37.47,True,False,CT
+Lee,Mallow,K,Blanched,Steamed,-0.49,-12.62,True,False,neither
+Lee,Mallow,K,Blanched,Microwaved,0.14,12.43,True,False,neither
+Lee,Mallow,K,Steamed,Microwaved,0.63,25.05,True,False,T
+Lee,Mallow,alpha,Boiled,Blanched,0.52,10.33,True,False,neither
+Lee,Mallow,alpha,Boiled,Steamed,-0.16,4.52,True,True,neither
+Lee,Mallow,alpha,Boiled,Microwaved,0.0,26.92,False,False,neither
+Lee,Mallow,alpha,Blanched,Steamed,-0.68,-5.81,True,False,neither
+Lee,Mallow,alpha,Blanched,Microwaved,-0.52,16.59,True,True,neither
+Lee,Mallow,alpha,Steamed,Microwaved,0.16,22.4,True,False,neither
+Lee,Mallow,beta,Boiled,Blanched,-5.03,-9.24,True,False,neither
+Lee,Mallow,beta,Boiled,Steamed,7.5,24.31,True,False,neither
+Lee,Mallow,beta,Boiled,Microwaved,-5.17,7.98,True,True,neither
+Lee,Mallow,beta,Blanched,Steamed,12.53,33.55,True,False,CT
+Lee,Mallow,beta,Blanched,Microwaved,-0.14,17.22,True,True,neither
+Lee,Mallow,beta,Steamed,Microwaved,-12.67,-16.33,True,False,C
+Lee,Perilla leaf,K,Boiled,Blanched,-1.68,-55.01,True,False,T
+Lee,Perilla leaf,K,Boiled,Steamed,-3.06,-98.99,True,False,CT
+Lee,Perilla leaf,K,Boiled,Microwaved,-1.47,-53.22,True,False,T
+Lee,Perilla leaf,K,Blanched,Steamed,-1.38,-43.98,True,False,neither
+Lee,Perilla leaf,K,Blanched,Microwaved,0.21,1.79,True,False,neither
+Lee,Perilla leaf,K,Steamed,Microwaved,1.59,45.77,True,False,neither
+Lee,Perilla leaf,alpha,Boiled,Blanched,8.03,4.72,True,False,neither
+Lee,Perilla leaf,alpha,Boiled,Steamed,-13.78,-40.83,True,False,C
+Lee,Perilla leaf,alpha,Boiled,Microwaved,3.31,-12.25,True,True,neither
+Lee,Perilla leaf,alpha,Blanched,Steamed,-21.81,-45.55,True,False,C
+Lee,Perilla leaf,alpha,Blanched,Microwaved,-4.72,-16.97,True,False,neither
+Lee,Perilla leaf,alpha,Steamed,Microwaved,17.09,28.58,True,False,C
+Lee,Perilla leaf,beta,Boiled,Blanched,-8.48,-19.13,True,False,CT
+Lee,Perilla leaf,beta,Boiled,Steamed,-1.97,-7.03,True,False,neither
+Lee,Perilla leaf,beta,Boiled,Microwaved,-4.77,-15.53,True,False,T
+Lee,Perilla leaf,beta,Blanched,Steamed,6.51,12.1,True,False,neither
+Lee,Perilla leaf,beta,Blanched,Microwaved,3.71,3.6,True,False,neither
+Lee,Perilla leaf,beta,Steamed,Microwaved,-2.8,-8.5,True,False,neither
+Lee,Potato,C,Boiled,Blanched,-14.16,-23.41,True,False,CT
+Lee,Potato,C,Boiled,Steamed,-20.51,-33.86,True,False,CT
+Lee,Potato,C,Boiled,Microwaved,-32.41,-27.07,True,False,CT
+Lee,Potato,C,Blanched,Steamed,-6.35,-10.45,True,False,neither
+Lee,Potato,C,Blanched,Microwaved,-18.25,-3.66,True,False,C
+Lee,Potato,C,Steamed,Microwaved,-11.9,6.79,True,True,C
+Lee,Potato,K,Boiled,Blanched,0.01,46.45,True,False,CT
+Lee,Potato,K,Boiled,Steamed,0.0,65.18,False,False,T
+Lee,Potato,K,Boiled,Microwaved,0.0,45.84,False,False,T
+Lee,Potato,K,Blanched,Steamed,-0.01,18.73,True,True,CT
+Lee,Potato,K,Blanched,Microwaved,-0.01,-0.61,True,False,neither
+Lee,Potato,K,Steamed,Microwaved,0.0,-19.34,False,False,T
+Lee,Potato,alpha,Boiled,Blanched,-0.07,-12.73,True,False,CT
+Lee,Potato,alpha,Boiled,Steamed,0.04,5.23,True,False,neither
+Lee,Potato,alpha,Boiled,Microwaved,-0.04,11.42,True,True,T
+Lee,Potato,alpha,Blanched,Steamed,0.11,17.96,True,False,CT
+Lee,Potato,alpha,Blanched,Microwaved,0.03,24.15,True,False,T
+Lee,Potato,alpha,Steamed,Microwaved,-0.08,6.19,True,True,C
+Lee,Spinach,C,Boiled,Blanched,-63.82,-17.73,True,False,CT
+Lee,Spinach,C,Boiled,Steamed,-42.64,-4.63,True,False,neither
+Lee,Spinach,C,Boiled,Microwaved,-279.12,-50.98,True,False,CT
+Lee,Spinach,C,Blanched,Steamed,21.18,13.1,True,False,T
+Lee,Spinach,C,Blanched,Microwaved,-215.3,-33.25,True,False,CT
+Lee,Spinach,C,Steamed,Microwaved,-236.48,-46.35,True,False,CT
+Lee,Spinach,K,Boiled,Blanched,0.34,-2.34,True,True,neither
+Lee,Spinach,K,Boiled,Steamed,0.08,7.23,True,False,neither
+Lee,Spinach,K,Boiled,Microwaved,-0.98,-26.28,True,False,neither
+Lee,Spinach,K,Blanched,Steamed,-0.26,9.57,True,True,neither
+Lee,Spinach,K,Blanched,Microwaved,-1.32,-23.94,True,False,C
+Lee,Spinach,K,Steamed,Microwaved,-1.06,-33.51,True,False,T
+Lee,Spinach,alpha,Boiled,Blanched,7.18,6.73,True,False,C
+Lee,Spinach,alpha,Boiled,Steamed,-5.56,-7.05,True,False,C
+Lee,Spinach,alpha,Boiled,Microwaved,-4.68,-16.08,True,False,C
+Lee,Spinach,alpha,Blanched,Steamed,-12.74,-13.78,True,False,C
+Lee,Spinach,alpha,Blanched,Microwaved,-11.86,-22.81,True,False,C
+Lee,Spinach,alpha,Steamed,Microwaved,0.88,-9.03,True,True,neither
+Lee,Spinach,beta,Boiled,Blanched,11.04,15.6,True,False,C
+Lee,Spinach,beta,Boiled,Steamed,5.36,17.76,True,False,neither
+Lee,Spinach,beta,Boiled,Microwaved,-5.04,-12.24,True,False,neither
+Lee,Spinach,beta,Blanched,Steamed,-5.68,2.16,True,True,neither
+Lee,Spinach,beta,Blanched,Microwaved,-16.08,-27.84,True,False,CT
+Lee,Spinach,beta,Steamed,Microwaved,-10.4,-30.0,True,False,CT
+Lee,Sweet potato,C,Boiled,Blanched,6.28,6.16,True,False,neither
+Lee,Sweet potato,C,Boiled,Steamed,13.88,14.42,True,False,T
+Lee,Sweet potato,C,Boiled,Microwaved,-88.53,-26.35,True,False,CT
+Lee,Sweet potato,C,Blanched,Steamed,7.6,8.26,True,False,neither
+Lee,Sweet potato,C,Blanched,Microwaved,-94.81,-32.51,True,False,CT
+Lee,Sweet potato,C,Steamed,Microwaved,-102.41,-40.77,True,False,CT
+Lee,Sweet potato,alpha,Boiled,Blanched,-0.12,-1.06,True,False,neither
+Lee,Sweet potato,alpha,Boiled,Steamed,-0.84,-10.41,True,False,C
+Lee,Sweet potato,alpha,Boiled,Microwaved,-1.62,8.46,True,True,C
+Lee,Sweet potato,alpha,Blanched,Steamed,-0.72,-9.35,True,False,C
+Lee,Sweet potato,alpha,Blanched,Microwaved,-1.5,9.52,True,True,C
+Lee,Sweet potato,alpha,Steamed,Microwaved,-0.78,18.87,True,True,CT
+Lee,Zucchini,C,Boiled,Blanched,-32.04,-23.3,True,False,CT
+Lee,Zucchini,C,Boiled,Steamed,-67.71,-25.53,True,False,CT
+Lee,Zucchini,C,Boiled,Microwaved,-73.98,-29.02,True,False,CT
+Lee,Zucchini,C,Blanched,Steamed,-35.67,-2.23,True,False,C
+Lee,Zucchini,C,Blanched,Microwaved,-41.94,-5.72,True,False,C
+Lee,Zucchini,C,Steamed,Microwaved,-6.27,-3.49,True,False,neither
+Lee,Zucchini,K,Boiled,Blanched,0.0,-6.69,False,False,neither
+Lee,Zucchini,K,Boiled,Steamed,-0.02,-3.13,True,False,neither
+Lee,Zucchini,K,Boiled,Microwaved,-0.06,-14.86,True,False,CT
+Lee,Zucchini,K,Blanched,Steamed,-0.02,3.56,True,True,neither
+Lee,Zucchini,K,Blanched,Microwaved,-0.06,-8.17,True,False,C
+Lee,Zucchini,K,Steamed,Microwaved,-0.04,-11.73,True,False,C
+Lee,Zucchini,alpha,Boiled,Blanched,1.18,19.99,True,False,CT
+Lee,Zucchini,alpha,Boiled,Steamed,0.14,11.23,True,False,T
+Lee,Zucchini,alpha,Boiled,Microwaved,-0.19,4.07,True,True,neither
+Lee,Zucchini,alpha,Blanched,Steamed,-1.04,-8.76,True,False,CT
+Lee,Zucchini,alpha,Blanched,Microwaved,-1.37,-15.92,True,False,CT
+Lee,Zucchini,alpha,Steamed,Microwaved,-0.33,-7.16,True,False,neither
+Lee,Zucchini,beta,Boiled,Blanched,-0.25,-32.2,True,False,T
+Lee,Zucchini,beta,Boiled,Steamed,-0.46,-40.34,True,False,CT
+Lee,Zucchini,beta,Boiled,Microwaved,-0.41,-35.08,True,False,CT
+Lee,Zucchini,beta,Blanched,Steamed,-0.21,-8.14,True,False,neither
+Lee,Zucchini,beta,Blanched,Microwaved,-0.16,-2.88,True,False,neither
+Lee,Zucchini,beta,Steamed,Microwaved,0.05,5.26,True,False,neither
+Wu,Broccoli,1,Boil,Steam,-0.33,-39.2,True,False,-
+Wu,Broccoli,1,Boil,Microwave,-0.63,-74.8,True,False,-
+Wu,Broccoli,1,Steam,Microwave,-0.3,-35.6,True,False,-
+Wu,Broccoli,2,Boil,Steam,-0.16,-72.1,True,False,-
+Wu,Broccoli,2,Boil,Microwave,-0.25,-111.9,True,False,-
+Wu,Broccoli,2,Steam,Microwave,-0.09,-39.8,True,False,-
+Wu,Broccoli,3,Boil,Steam,-0.07,-37.4,True,False,-
+Wu,Broccoli,3,Boil,Microwave,-0.1,-55.6,True,False,-
+Wu,Broccoli,3,Steam,Microwave,-0.03,-18.2,True,False,-
+Wu,Broccoli,4,Boil,Steam,-0.09,-40.0,True,False,-
+Wu,Broccoli,4,Boil,Microwave,-0.22,-94.7,True,False,-
+Wu,Broccoli,4,Steam,Microwave,-0.13,-54.7,True,False,-
+Wu,Broccoli,5,Boil,Steam,-0.22,-47.4,True,False,-
+Wu,Broccoli,5,Boil,Microwave,-0.45,-94.7,True,False,-
+Wu,Broccoli,5,Steam,Microwave,-0.23,-47.3,True,False,-
+Wu,Broccoli,6,Boil,Steam,-0.15,-53.7,True,False,-
+Wu,Broccoli,6,Boil,Microwave,-0.26,-94.5,True,False,-
+Wu,Broccoli,6,Steam,Microwave,-0.11,-40.8,True,False,-
+Wu,Broccoli,7,Boil,Steam,-0.15,-33.4,True,False,-
+Wu,Broccoli,7,Boil,Microwave,-0.35,-77.9,True,False,-
+Wu,Broccoli,7,Steam,Microwave,-0.2,-44.5,True,False,-
+Wu,Broccoli,8,Boil,Steam,-0.03,-26.0,True,False,-
+Wu,Broccoli,8,Boil,Microwave,-0.08,-71.6,True,False,-
+Wu,Broccoli,8,Steam,Microwave,-0.05,-45.6,True,False,-
+Lucia,Florets,Folate,Steam,Boil,87.03,13.22,True,False,-
+Lucia,Kale,Folate,Sliced-fried,Torn-fried,49.81,5.67,True,False,-
+Lisciani,Dark green zucchini,Ca,Steam,Microwave,-13.0,-22.0,True,False,-
+Lisciani,Dark green zucchini,Ca,Steam,Grill,1.0,4.0,True,False,-
+Lisciani,Dark green zucchini,Ca,Microwave,Grill,14.0,26.0,True,False,-
+Lisciani,Dark green zucchini,Fe,Steam,Microwave,1.5,4.0,True,False,-
+Lisciani,Dark green zucchini,Fe,Steam,Grill,0.9,17.0,True,False,-
+Lisciani,Dark green zucchini,Fe,Microwave,Grill,-0.6,13.0,True,True,-
+Lisciani,Dark green zucchini,K,Steam,Microwave,-33.0,-16.0,True,False,-
+Lisciani,Dark green zucchini,K,Steam,Grill,-31.0,2.0,True,True,-
+Lisciani,Dark green zucchini,K,Microwave,Grill,2.0,18.0,True,False,-
+Lisciani,Dark green zucchini,Mg,Steam,Microwave,13.0,-11.0,True,True,-
+Lisciani,Dark green zucchini,Mg,Steam,Grill,-3.0,3.0,True,True,-
+Lisciani,Dark green zucchini,Mg,Microwave,Grill,-16.0,14.0,True,True,-
+Lisciani,Dark green zucchini,Mn,Steam,Microwave,-0.7,-28.0,True,False,-
+Lisciani,Dark green zucchini,Mn,Steam,Grill,-0.1,-1.0,True,False,-
+Lisciani,Dark green zucchini,Mn,Microwave,Grill,0.6,27.0,True,False,-
+Lisciani,Dark green zucchini,Na,Steam,Microwave,-2.0,-34.0,True,False,-
+Lisciani,Dark green zucchini,Na,Steam,Grill,-6.0,-35.0,True,False,-
+Lisciani,Dark green zucchini,Na,Microwave,Grill,-4.0,-1.0,True,False,-
+Lisciani,Dark green zucchini,P,Steam,Microwave,24.0,-12.0,True,True,-
+Lisciani,Dark green zucchini,P,Steam,Grill,11.0,5.0,True,False,-
+Lisciani,Dark green zucchini,P,Microwave,Grill,-13.0,17.0,True,True,-
+Lisciani,Dark green zucchini,Zn,Steam,Microwave,0.3,-11.0,True,True,-
+Lisciani,Dark green zucchini,Zn,Steam,Grill,0.2,7.0,True,False,-
+Lisciani,Dark green zucchini,Zn,Microwave,Grill,-0.1,18.0,True,True,-
+Lisciani,Eggplant,Ca,Microwave,Grill,70.0,24.0,True,False,-
+Lisciani,Eggplant,Fe,Microwave,Grill,-0.3,-20.0,True,False,-
+Lisciani,Eggplant,K,Microwave,Grill,118.0,-4.0,True,True,-
+Lisciani,Eggplant,Mg,Microwave,Grill,3.0,-7.0,True,True,-
+Lisciani,Eggplant,Mn,Microwave,Grill,-0.2,-23.0,True,False,-
+Lisciani,Eggplant,Na,Microwave,Grill,3.0,0.0,False,False,-
+Lisciani,Eggplant,P,Microwave,Grill,-5.0,-10.0,True,False,-
+Lisciani,Eggplant,Zn,Microwave,Grill,0.4,9.0,True,False,-
+Lisciani,Potato,Ca,Steam,Microwave,-2.0,-2.0,True,False,-
+Lisciani,Potato,Fe,Steam,Microwave,0.1,6.0,True,False,-
+Lisciani,Potato,K,Steam,Microwave,94.0,6.0,True,False,-
+Lisciani,Potato,Mg,Steam,Microwave,-8.0,-5.0,True,False,-
+Lisciani,Potato,Mn,Steam,Microwave,-0.02,0.0,False,False,-
+Lisciani,Potato,Na,Steam,Microwave,-2.0,-21.0,True,False,-
+Lisciani,Potato,P,Steam,Microwave,26.0,14.0,True,False,-
+Lisciani,Potato,Zn,Steam,Microwave,0.05,6.0,True,False,-
+Lisciani,Romanesche zucchini,Ca,Steam,Microwave,-43.0,-16.0,True,False,-
+Lisciani,Romanesche zucchini,Ca,Steam,Grill,-147.0,-45.0,True,False,-
+Lisciani,Romanesche zucchini,Ca,Microwave,Grill,-104.0,-29.0,True,False,-
+Lisciani,Romanesche zucchini,Fe,Steam,Microwave,0.0,-3.0,False,False,-
+Lisciani,Romanesche zucchini,Fe,Steam,Grill,1.2,23.0,True,False,-
+Lisciani,Romanesche zucchini,Fe,Microwave,Grill,1.2,26.0,True,False,-
+Lisciani,Romanesche zucchini,K,Steam,Microwave,-273.0,-7.0,True,False,-
+Lisciani,Romanesche zucchini,K,Steam,Grill,-1736.0,-28.0,True,False,-
+Lisciani,Romanesche zucchini,K,Microwave,Grill,-1463.0,-21.0,True,False,-
+Lisciani,Romanesche zucchini,Mg,Steam,Microwave,-23.0,-6.0,True,False,-
+Lisciani,Romanesche zucchini,Mg,Steam,Grill,-5.0,3.0,True,True,-
+Lisciani,Romanesche zucchini,Mg,Microwave,Grill,18.0,9.0,True,False,-
+Lisciani,Romanesche zucchini,Mn,Steam,Microwave,-0.1,-3.0,True,False,-
+Lisciani,Romanesche zucchini,Mn,Steam,Grill,-0.1,0.0,False,False,-
+Lisciani,Romanesche zucchini,Mn,Microwave,Grill,0.0,3.0,False,False,-
+Lisciani,Romanesche zucchini,Na,Steam,Microwave,-8.0,-42.0,True,False,-
+Lisciani,Romanesche zucchini,Na,Steam,Grill,-3.0,-13.0,True,False,-
+Lisciani,Romanesche zucchini,Na,Microwave,Grill,5.0,29.0,True,False,-
+Lisciani,Romanesche zucchini,P,Steam,Microwave,-57.0,-8.0,True,False,-
+Lisciani,Romanesche zucchini,P,Steam,Grill,17.0,6.0,True,False,-
+Lisciani,Romanesche zucchini,P,Microwave,Grill,74.0,14.0,True,False,-
+Lisciani,Romanesche zucchini,Zn,Steam,Microwave,0.0,-2.0,False,False,-
+Lisciani,Romanesche zucchini,Zn,Steam,Grill,0.1,5.0,True,False,-
+Lisciani,Romanesche zucchini,Zn,Microwave,Grill,0.1,7.0,True,False,-
+Dietz,Carrot,alpha-carotene,Boil,Steam,-2.1,-75.0,True,False,-
+Dietz,Carrot,beta,Boil,Steam,-2.9,-39.0,True,False,-
+Dietz,Lettuce,beta,Boil,Steam,-1.2,-57.0,True,False,-
+Dietz,Spinach,beta,Boil,Steam,-1.5,-20.0,True,False,-
+Dietz,Winged bean leaves,beta,Boil,Steam,-0.3,36.0,True,True,-

@@ -1,0 +1,401 @@
+food,method,field,value,letters
+Broccoli,Raw,C,668.04,c
+Broccoli,Raw,C_TR,100.00,b
+Broccoli,Raw,K,1.54,a
+Broccoli,Raw,K_TR,100.00,a
+Broccoli,Raw,alpha,14.87,b
+Broccoli,Raw,alpha_TR,100.00,b
+Broccoli,Raw,beta,2.56,ab
+Broccoli,Raw,beta_TR,100.00,ab
+Broccoli,Boiled,C,370.04,d
+Broccoli,Boiled,C_TR,52.85,d
+Broccoli,Boiled,K,1.59,a
+Broccoli,Boiled,K_TR,98.89,a
+Broccoli,Boiled,alpha,25.39,a
+Broccoli,Boiled,alpha_TR,166.96,a
+Broccoli,Boiled,beta,2.33,bc
+Broccoli,Boiled,beta_TR,89.40,ab
+Broccoli,Blanched,C,615.42,c
+Broccoli,Blanched,C_TR,88.86,c
+Broccoli,Blanched,K,1.69,a
+Broccoli,Blanched,K_TR,108.81,a
+Broccoli,Blanched,alpha,25.84,a
+Broccoli,Blanched,alpha_TR,170.19,a
+Broccoli,Blanched,beta,2.01,c
+Broccoli,Blanched,beta_TR,78.23,b
+Broccoli,Steamed,C,761.48,b
+Broccoli,Steamed,C_TR,111.21,a
+Broccoli,Steamed,K,1.90,a
+Broccoli,Steamed,K_TR,123.08,a
+Broccoli,Steamed,alpha,24.20,a
+Broccoli,Steamed,alpha_TR,161.62,a
+Broccoli,Steamed,beta,2.71,ab
+Broccoli,Steamed,beta_TR,105.93,a
+Broccoli,Microwaved,C,836.15,a
+Broccoli,Microwaved,C_TR,112.76,a
+Broccoli,Microwaved,K,1.71,a
+Broccoli,Microwaved,K_TR,101.76,a
+Broccoli,Microwaved,alpha,23.73,a
+Broccoli,Microwaved,alpha_TR,144.59,a
+Broccoli,Microwaved,beta,3.02,a
+Broccoli,Microwaved,beta_TR,109.71,a
+Chard,Raw,C,163.04,a
+Chard,Raw,C_TR,100.00,a
+Chard,Raw,K,1.59,c
+Chard,Raw,K_TR,100.00,b
+Chard,Raw,alpha,10.74,d
+Chard,Raw,alpha_TR,100.00,c
+Chard,Raw,beta,15.22,d
+Chard,Raw,beta_TR,100.00,b
+Chard,Boiled,C,0.00,c
+Chard,Boiled,C_TR,0.00,c
+Chard,Boiled,K,2.95,a
+Chard,Boiled,K_TR,116.23,a
+Chard,Boiled,alpha,23.50,a
+Chard,Boiled,alpha_TR,136.71,a
+Chard,Boiled,beta,30.06,a
+Chard,Boiled,beta_TR,124.22,a
+Chard,Blanched,C,124.58,b
+Chard,Blanched,C_TR,59.69,b
+Chard,Blanched,K,2.38,b
+Chard,Blanched,K_TR,116.73,a
+Chard,Blanched,alpha,15.73,c
+Chard,Blanched,alpha_TR,114.50,b
+Chard,Blanched,beta,21.28,c
+Chard,Blanched,beta_TR,109.36,ab
+Chard,Steamed,C,0.00,c
+Chard,Steamed,C_TR,0.00,c
+Chard,Steamed,K,2.24,b
+Chard,Steamed,K_TR,105.60,ab
+Chard,Steamed,alpha,15.00,c
+Chard,Steamed,alpha_TR,104.31,bc
+Chard,Steamed,beta,25.40,b
+Chard,Steamed,beta_TR,125.37,a
+Chard,Microwaved,C,173.43,a
+Chard,Microwaved,C_TR,67.64,b
+Chard,Microwaved,K,2.82,a
+Chard,Microwaved,K_TR,112.62,ab
+Chard,Microwaved,alpha,17.40,b
+Chard,Microwaved,alpha_TR,102.80,c
+Chard,Microwaved,beta,26.78,b
+Chard,Microwaved,beta_TR,112.06,a
+Mallow,Raw,C,ND,
+Mallow,Raw,C_TR,ND,
+Mallow,Raw,K,3.41,a
+Mallow,Raw,K_TR,100.00,ab
+Mallow,Raw,alpha,6.43,b
+Mallow,Raw,alpha_TR,100.00,b
+Mallow,Raw,beta,34.99,b
+Mallow,Raw,beta_TR,100.00,ab
+Mallow,Boiled,C,ND,
+Mallow,Boiled,C_TR,ND,
+Mallow,Boiled,K,3.00,a
+Mallow,Boiled,K_TR,81.75,b
+Mallow,Boiled,alpha,10.33,a
+Mallow,Boiled,alpha_TR,149.86,a
+Mallow,Boiled,beta,41.39,ab
+Mallow,Boiled,beta_TR,109.92,ab
+Mallow,Blanched,C,ND,
+Mallow,Blanched,C_TR,ND,
+Mallow,Blanched,K,2.17,b
+Mallow,Blanched,K_TR,56.71,cd
+Mallow,Blanched,alpha,9.81,a
+Mallow,Blanched,alpha_TR,139.53,a
+Mallow,Blanched,beta,46.42,a
+Mallow,Blanched,beta_TR,119.16,a
+Mallow,Steamed,C,ND,
+Mallow,Steamed,C_TR,ND,
+Mallow,Steamed,K,2.66,ab
+Mallow,Steamed,K_TR,69.33,bc
+Mallow,Steamed,alpha,10.49,a
+Mallow,Steamed,alpha_TR,145.34,a
+Mallow,Steamed,beta,33.89,b
+Mallow,Steamed,beta_TR,85.61,b
+Mallow,Microwaved,C,ND,
+Mallow,Microwaved,C_TR,ND,
+Mallow,Microwaved,K,2.03,b
+Mallow,Microwaved,K_TR,44.28,d
+Mallow,Microwaved,alpha,10.33,a
+Mallow,Microwaved,alpha_TR,122.94,ab
+Mallow,Microwaved,beta,46.56,a
+Mallow,Microwaved,beta_TR,101.94,ab
+Potato,Raw,C,58.30,a
+Potato,Raw,C_TR,100.00,a
+Potato,Raw,K,0.02,b
+Potato,Raw,K_TR,100.00,b
+Potato,Raw,alpha,0.56,a
+Potato,Raw,alpha_TR,100.00,a
+Potato,Raw,beta,ND,
+Potato,Raw,beta_TR,ND,
+Potato,Boiled,C,30.57,c
+Potato,Boiled,C_TR,49.79,c
+Potato,Boiled,K,0.03,a
+Potato,Boiled,K_TR,141.16,a
+Potato,Boiled,alpha,0.43,cd
+Potato,Boiled,alpha_TR,71.38,c
+Potato,Boiled,beta,ND,
+Potato,Boiled,beta_TR,ND,
+Potato,Blanched,C,44.73,b
+Potato,Blanched,C_TR,73.20,b
+Potato,Blanched,K,0.02,b
+Potato,Blanched,K_TR,94.71,b
+Potato,Blanched,alpha,0.50,ab
+Potato,Blanched,alpha_TR,84.11,b
+Potato,Blanched,beta,ND,
+Potato,Blanched,beta_TR,ND,
+Potato,Steamed,C,51.08,b
+Potato,Steamed,C_TR,83.65,b
+Potato,Steamed,K,0.03,a
+Potato,Steamed,K_TR,75.98,c
+Potato,Steamed,alpha,0.39,d
+Potato,Steamed,alpha_TR,66.15,cd
+Potato,Steamed,beta,ND,
+Potato,Steamed,beta_TR,ND,
+Potato,Microwaved,C,62.98,a
+Potato,Microwaved,C_TR,76.86,b
+Potato,Microwaved,K,0.03,ab
+Potato,Microwaved,K_TR,95.32,b
+Potato,Microwaved,alpha,0.47,bc
+Potato,Microwaved,alpha_TR,59.96,d
+Potato,Microwaved,beta,ND,
+Potato,Microwaved,beta_TR,ND,
+Sweet potato,Raw,C,131.35,b
+Sweet potato,Raw,C_TR,100.00,a
+Sweet potato,Raw,K,ND,
+Sweet potato,Raw,K_TR,ND,
+Sweet potato,Raw,alpha,5.68,bc
+Sweet potato,Raw,alpha_TR,100.00,a
+Sweet potato,Raw,beta,ND,
+Sweet potato,Raw,beta_TR,ND,
+Sweet potato,Boiled,C,95.20,c
+Sweet potato,Boiled,C_TR,73.86,b
+Sweet potato,Boiled,K,ND,
+Sweet potato,Boiled,K_TR,ND,
+Sweet potato,Boiled,alpha,5.44,c
+Sweet potato,Boiled,alpha_TR,97.18,ab
+Sweet potato,Boiled,beta,ND,
+Sweet potato,Boiled,beta_TR,ND,
+Sweet potato,Blanched,C,88.92,c
+Sweet potato,Blanched,C_TR,67.70,bc
+Sweet potato,Blanched,K,ND,
+Sweet potato,Blanched,K_TR,ND,
+Sweet potato,Blanched,alpha,5.56,c
+Sweet potato,Blanched,alpha_TR,98.24,ab
+Sweet potato,Blanched,beta,ND,
+Sweet potato,Blanched,beta_TR,ND,
+Sweet potato,Steamed,C,81.32,c
+Sweet potato,Steamed,C_TR,59.44,c
+Sweet potato,Steamed,K,ND,
+Sweet potato,Steamed,K_TR,ND,
+Sweet potato,Steamed,alpha,6.28,b
+Sweet potato,Steamed,alpha_TR,107.59,a
+Sweet potato,Steamed,beta,ND,
+Sweet potato,Steamed,beta_TR,ND,
+Sweet potato,Microwaved,C,183.73,a
+Sweet potato,Microwaved,C_TR,100.21,a
+Sweet potato,Microwaved,K,ND,
+Sweet potato,Microwaved,K_TR,ND,
+Sweet potato,Microwaved,alpha,7.06,a
+Sweet potato,Microwaved,alpha_TR,88.72,b
+Sweet potato,Microwaved,beta,ND,
+Sweet potato,Microwaved,beta_TR,ND,
+Carrot,Raw,C,39.92,b
+Carrot,Raw,C_TR,100.00,a
+Carrot,Raw,K,0.04,b
+Carrot,Raw,K_TR,100.00,a
+Carrot,Raw,alpha,3.74,b
+Carrot,Raw,alpha_TR,100.00,a
+Carrot,Raw,beta,29.38,a
+Carrot,Raw,beta_TR,100.00,a
+Carrot,Boiled,C,56.62,d
+Carrot,Boiled,C_TR,55.33,c
+Carrot,Boiled,K,0.04,b
+Carrot,Boiled,K_TR,85.02,ab
+Carrot,Boiled,alpha,3.04,c
+Carrot,Boiled,alpha_TR,69.46,b
+Carrot,Boiled,beta,16.23,cd
+Carrot,Boiled,beta_TR,47.36,c
+Carrot,Blanched,C,32.15,cd
+Carrot,Blanched,C_TR,72.71,b
+Carrot,Blanched,K,0.03,b
+Carrot,Blanched,K_TR,71.86,b
+Carrot,Blanched,alpha,3.49,bc
+Carrot,Blanched,alpha_TR,84.26,ab
+Carrot,Blanched,beta,19.02,bc
+Carrot,Blanched,beta_TR,58.29,b
+Carrot,Steamed,C,33.49,bc
+Carrot,Steamed,C_TR,70.51,b
+Carrot,Steamed,K,0.04,b
+Carrot,Steamed,K_TR,69.87,b
+Carrot,Steamed,alpha,3.98,b
+Carrot,Steamed,alpha_TR,89.79,a
+Carrot,Steamed,beta,14.06,d
+Carrot,Steamed,beta_TR,40.02,d
+Carrot,Microwaved,C,63.00,a
+Carrot,Microwaved,C_TR,92.02,a
+Carrot,Microwaved,K,0.06,a
+Carrot,Microwaved,K_TR,85.35,ab
+Carrot,Microwaved,alpha,5.55,a
+Carrot,Microwaved,alpha_TR,86.62,ab
+Carrot,Microwaved,beta,20.66,b
+Carrot,Microwaved,beta_TR,40.80,d
+Crown daisy,Raw,C,ND,
+Crown daisy,Raw,C_TR,ND,
+Crown daisy,Raw,K,1.19,c
+Crown daisy,Raw,K_TR,100.00,a
+Crown daisy,Raw,alpha,3.72,d
+Crown daisy,Raw,alpha_TR,100.00,c
+Crown daisy,Raw,beta,7.78,b
+Crown daisy,Raw,beta_TR,100.00,a
+Crown daisy,Boiled,C,ND,
+Crown daisy,Boiled,C_TR,ND,
+Crown daisy,Boiled,K,1.70,a
+Crown daisy,Boiled,K_TR,100.11,a
+Crown daisy,Boiled,alpha,8.23,ab
+Crown daisy,Boiled,alpha_TR,148.40,ab
+Crown daisy,Boiled,beta,6.34,b
+Crown daisy,Boiled,beta_TR,57.38,b
+Crown daisy,Blanched,C,ND,
+Crown daisy,Blanched,C_TR,ND,
+Crown daisy,Blanched,K,1.31,bc
+Crown daisy,Blanched,K_TR,89.67,a
+Crown daisy,Blanched,alpha,6.98,bc
+Crown daisy,Blanched,alpha_TR,149.52,ab
+Crown daisy,Blanched,beta,8.06,b
+Crown daisy,Blanched,beta_TR,86.10,ab
+Crown daisy,Steamed,C,ND,
+Crown daisy,Steamed,C_TR,ND,
+Crown daisy,Steamed,K,1.54,ab
+Crown daisy,Steamed,K_TR,89.42,a
+Crown daisy,Steamed,alpha,9.01,a
+Crown daisy,Steamed,alpha_TR,159.11,a
+Crown daisy,Steamed,beta,10.67,a
+Crown daisy,Steamed,beta_TR,96.83,a
+Crown daisy,Microwaved,C,ND,
+Crown daisy,Microwaved,C_TR,ND,
+Crown daisy,Microwaved,K,0.73,d
+Crown daisy,Microwaved,K_TR,49.80,b
+Crown daisy,Microwaved,alpha,6.17,c
+Crown daisy,Microwaved,alpha_TR,130.74,b
+Crown daisy,Microwaved,beta,7.70,b
+Crown daisy,Microwaved,beta_TR,83.34,ab
+Perilla leaf,Raw,C,ND,
+Perilla leaf,Raw,C_TR,ND,
+Perilla leaf,Raw,K,3.18,c
+Perilla leaf,Raw,K_TR,100.00,b
+Perilla leaf,Raw,alpha,42.01,c
+Perilla leaf,Raw,alpha_TR,100.00,b
+Perilla leaf,Raw,beta,42.63,a
+Perilla leaf,Raw,beta_TR,100.00,a
+Perilla leaf,Boiled,C,ND,
+Perilla leaf,Boiled,C_TR,ND,
+Perilla leaf,Boiled,K,4.74,b
+Perilla leaf,Boiled,K_TR,116.66,b
+Perilla leaf,Boiled,alpha,78.29,b
+Perilla leaf,Boiled,alpha_TR,151.61,a
+Perilla leaf,Boiled,beta,34.26,b
+Perilla leaf,Boiled,beta_TR,65.72,c
+Perilla leaf,Blanched,C,ND,
+Perilla leaf,Blanched,C_TR,ND,
+Perilla leaf,Blanched,K,6.42,ab
+Perilla leaf,Blanched,K_TR,171.67,a
+Perilla leaf,Blanched,alpha,70.26,b
+Perilla leaf,Blanched,alpha_TR,146.89,a
+Perilla leaf,Blanched,beta,42.74,a
+Perilla leaf,Blanched,beta_TR,84.85,b
+Perilla leaf,Steamed,C,ND,
+Perilla leaf,Steamed,C_TR,ND,
+Perilla leaf,Steamed,K,7.80,a
+Perilla leaf,Steamed,K_TR,215.65,a
+Perilla leaf,Steamed,alpha,92.07,a
+Perilla leaf,Steamed,alpha_TR,192.44,a
+Perilla leaf,Steamed,beta,36.23,ab
+Perilla leaf,Steamed,beta_TR,72.75,bc
+Perilla leaf,Microwaved,C,ND,
+Perilla leaf,Microwaved,C_TR,ND,
+Perilla leaf,Microwaved,K,6.21,ab
+Perilla leaf,Microwaved,K_TR,169.88,a
+Perilla leaf,Microwaved,alpha,74.98,b
+Perilla leaf,Microwaved,alpha_TR,163.86,a
+Perilla leaf,Microwaved,beta,39.03,ab
+Perilla leaf,Microwaved,beta_TR,81.25,b
+Spinach,Raw,C,337.48,b
+Spinach,Raw,C_TR,100.00,a
+Spinach,Raw,K,2.34,c
+Spinach,Raw,K_TR,100.00,ab
+Spinach,Raw,alpha,20.03,d
+Spinach,Raw,alpha_TR,100.00,b
+Spinach,Raw,beta,27.56,d
+Spinach,Raw,beta_TR,100.00,ab
+Spinach,Boiled,C,220.14,d
+Spinach,Boiled,C_TR,40.12,c
+Spinach,Boiled,K,3.69,ab
+Spinach,Boiled,K_TR,94.93,ab
+Spinach,Boiled,alpha,52.00,b
+Spinach,Boiled,alpha_TR,158.37,a
+Spinach,Boiled,beta,46.54,ab
+Spinach,Boiled,beta_TR,102.43,ab
+Spinach,Blanched,C,283.96,c
+Spinach,Blanched,C_TR,57.85,b
+Spinach,Blanched,K,3.35,bc
+Spinach,Blanched,K_TR,97.27,ab
+Spinach,Blanched,alpha,44.82,c
+Spinach,Blanched,alpha_TR,151.64,a
+Spinach,Blanched,beta,35.50,cd
+Spinach,Blanched,beta_TR,86.83,b
+Spinach,Steamed,C,262.78,cd
+Spinach,Steamed,C_TR,44.75,c
+Spinach,Steamed,K,3.61,ab
+Spinach,Steamed,K_TR,87.70,b
+Spinach,Steamed,alpha,57.56,a
+Spinach,Steamed,alpha_TR,165.42,a
+Spinach,Steamed,beta,41.18,bc
+Spinach,Steamed,beta_TR,84.67,b
+Spinach,Microwaved,C,499.26,a
+Spinach,Microwaved,C_TR,91.10,a
+Spinach,Microwaved,K,4.67,a
+Spinach,Microwaved,K_TR,121.21,a
+Spinach,Microwaved,alpha,56.68,a
+Spinach,Microwaved,alpha_TR,174.45,a
+Spinach,Microwaved,beta,51.58,a
+Spinach,Microwaved,beta_TR,114.67,a
+Zucchini,Raw,C,151.30,bc
+Zucchini,Raw,C_TR,100.00,a
+Zucchini,Raw,K,0.19,c
+Zucchini,Raw,K_TR,100.00,a
+Zucchini,Raw,alpha,2.99,b
+Zucchini,Raw,alpha_TR,100.00,cd
+Zucchini,Raw,beta,0.72,ab
+Zucchini,Raw,beta_TR,100.00,a
+Zucchini,Boiled,C,131.82,c
+Zucchini,Boiled,C_TR,63.71,b
+Zucchini,Boiled,K,0.23,b
+Zucchini,Boiled,K_TR,87.09,b
+Zucchini,Boiled,alpha,4.74,a
+Zucchini,Boiled,alpha_TR,116.24,a
+Zucchini,Boiled,beta,0.41,b
+Zucchini,Boiled,beta_TR,42.13,b
+Zucchini,Blanched,C,163.86,b
+Zucchini,Blanched,C_TR,87.01,a
+Zucchini,Blanched,K,0.23,b
+Zucchini,Blanched,K_TR,93.78,ab
+Zucchini,Blanched,alpha,3.56,b
+Zucchini,Blanched,alpha_TR,96.25,d
+Zucchini,Blanched,beta,0.66,ab
+Zucchini,Blanched,beta_TR,74.33,a
+Zucchini,Steamed,C,199.53,a
+Zucchini,Steamed,C_TR,89.24,a
+Zucchini,Steamed,K,0.25,b
+Zucchini,Steamed,K_TR,90.22,ab
+Zucchini,Steamed,alpha,4.60,a
+Zucchini,Steamed,alpha_TR,105.01,bc
+Zucchini,Steamed,beta,0.87,a
+Zucchini,Steamed,beta_TR,82.47,a
+Zucchini,Microwaved,C,205.80,a
+Zucchini,Microwaved,C_TR,92.73,a
+Zucchini,Microwaved,K,0.29,a
+Zucchini,Microwaved,K_TR,101.95,a
+Zucchini,Microwaved,alpha,4.93,a
+Zucchini,Microwaved,alpha_TR,112.17,ab
+Zucchini,Microwaved,beta,0.82,a
+Zucchini,Microwaved,beta_TR,77.21,a

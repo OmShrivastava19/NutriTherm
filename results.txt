@@ -1,0 +1,103 @@
+expansions [(0, 4), (1, 24), (5, 38)]                        L         U  expansion
+food   method                                
+Carrot Boiled   0.856824  0.390223  48.179815
+Potato Steamed  0.954504  0.759850  12.079198
+opposite 31 0
+          untied  reversal
+study                     
+Dietz          5         1
+Lee          197        34
+Lisciani      58        12
+Lucia          2         0
+Wu            24         0           unique  changed
+study                    
+Dietz          5        1
+Lee           33       10
+Lisciani      27        5
+Lucia          2        0
+Wu             8        0
+         sum  size
+analyte           
+C          4    41
+K          9    49
+alpha     14    59
+beta       7    48          unique  changed       tau
+analyte                           
+C             7        1  1.000000
+K             8        1  0.547723
+alpha        10        5  0.666667
+beta          8        3  0.833333 0.6666666666666669
+study         food analyte  unique  changed concentration  retention   gap separated      tau
+  Lee       Carrot   alpha    True     True    Microwaved    Steamed  3.17         C 0.666667
+  Lee       Carrot    beta    True     True    Microwaved   Blanched 17.49         T 0.333333
+  Lee        Chard       K    True     True        Boiled   Blanched  0.50         C 0.333333
+  Lee        Chard    beta    True     True        Boiled    Steamed  1.15         C 0.333333
+  Lee       Mallow   alpha    True     True       Steamed     Boiled  4.52   neither 0.182574
+  Lee       Mallow    beta    True     True    Microwaved   Blanched 17.22   neither 0.333333
+  Lee       Potato       C    True     True    Microwaved    Steamed  6.79         C 0.666667
+  Lee      Spinach   alpha    True     True       Steamed Microwaved  9.03   neither 0.666667
+  Lee Sweet potato   alpha    True     True    Microwaved    Steamed 18.87        CT 0.000000
+  Lee     Zucchini   alpha    True     True    Microwaved     Boiled  4.07   neither 0.666667 separated
+neither    17
+C           9
+CT          5
+T           3
+Name: count, dtype: int64
+   study                food analyte     first    second    dc    dt  untied  reversal separated
+Lisciani Dark green zucchini      Fe Microwave     Grill  -0.6  13.0    True      True         -
+Lisciani Dark green zucchini       K     Steam     Grill -31.0   2.0    True      True         -
+Lisciani Dark green zucchini      Mg     Steam Microwave  13.0 -11.0    True      True         -
+Lisciani Dark green zucchini      Mg     Steam     Grill  -3.0   3.0    True      True         -
+Lisciani Dark green zucchini      Mg Microwave     Grill -16.0  14.0    True      True         -
+Lisciani Dark green zucchini       P     Steam Microwave  24.0 -12.0    True      True         -
+Lisciani Dark green zucchini       P Microwave     Grill -13.0  17.0    True      True         -
+Lisciani Dark green zucchini      Zn     Steam Microwave   0.3 -11.0    True      True         -
+Lisciani Dark green zucchini      Zn Microwave     Grill  -0.1  18.0    True      True         -
+Lisciani            Eggplant       K Microwave     Grill 118.0  -4.0    True      True         -
+Lisciani            Eggplant      Mg Microwave     Grill   3.0  -7.0    True      True         -
+Lisciani Romanesche zucchini      Mg     Steam     Grill  -5.0   3.0    True      True         -
+0 197 34 10
+1 192 32 9
+2 185 28 8
+5 162 20 5
+10 128 11 3
+15 93 7 3
+192 32
+159 23
+192 34
+0 7 1
+1 105 21
+5 179 28
+reversal [0.11374408 0.23280423] 0.17791346973572036 0.15517241379310345 0.1907514450867052
+changed [0.16129032 0.4516129 ] 0.31666666666666665 0.26666666666666666 0.3448275862068966
+         H     lower     upper       grams
+2  1.25000  1.130952  1.381579  100.000000
+5  1.99865  1.808303  2.209035  159.892038
+8  2.75000  2.488095  3.039474  220.000000
+           food analyte     first      second     dc     dt  max_expansion
+0        Carrot       C    Boiled     Steamed  23.13 -15.18      48.179815
+1        Carrot    beta    Boiled  Microwaved  -4.43   6.56      48.179815
+2         Chard   alpha  Blanched  Microwaved  -1.67  11.70       0.116962
+3        Potato       K  Blanched     Steamed  -0.01  18.73      12.079198
+4  Sweet potato   alpha   Steamed  Microwaved  -0.78  18.87       0.579742
+Sweet potato: concentration increase %, relative retention decrease %, break-even and implied ratios 12.420382165605082 17.53880472162841 0.8895184135977338 0.7335075160739003
+All publication checks passed.
+analyte    method  printed_C  printed_TR  yield_ratio  ratio  TR_if_fresh  gap_ratio  gap_fresh
+     Na   Drained      48.41       40.34         0.47 40.342       18.961      0.002     21.379
+     Na Undrained      98.70       81.16         0.95 82.250       78.138      1.090      3.022
+     Na     Steam      75.80       75.65         0.76 63.167       48.007     12.483     27.643
+     Na     Saute      98.84       82.42         0.57 82.367       46.949      0.053     35.471
+      P   Drained      21.13       53.01         0.47 53.050       24.934      0.040     28.076
+      P Undrained      33.47       83.96         0.95 84.032       79.831      0.072      4.129
+      P     Steam      31.57       79.22         0.76 79.262       60.239      0.042     18.981
+      P     Saute      29.99       75.22         0.57 75.295       42.918      0.075     32.302
+      K   Drained     205.00       40.37         0.47 40.378       18.978      0.008     21.392
+      K Undrained     361.79       71.25         0.95 71.261       67.698      0.011      3.552
+      K     Steam     360.96       71.13         0.76 71.097       54.034      0.033     17.096
+      K     Saute     375.49       73.95         0.57 73.959       42.157      0.009     31.793
+median absolute gaps gap_ratio     0.041164
+gap_fresh    21.385837
+dtype: float64
+printed_TR 0
+TR_if_fresh 4
+All additional checks passed.

@@ -1,0 +1,6 @@
+food,analyte,first,second,dc,dt,max_expansion
+Carrot,C,Boiled,Steamed,23.13,-15.18,48.179814888837626
+Carrot,beta,Boiled,Microwaved,-4.43,6.56,48.179814888837626
+Chard,alpha,Blanched,Microwaved,-1.67,11.7,0.11696158389420397
+Potato,K,Blanched,Steamed,-0.01,18.73,12.079197659038666
+Sweet potato,alpha,Steamed,Microwaved,-0.78,18.87,0.5797419646956348
