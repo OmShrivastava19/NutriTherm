@@ -1,4 +1,4 @@
-When cooking methods change rank: nutrient concentration and true retention in vegetables
+Ranking reversals in vegetable nutrient concentration and true retention: mass balance and exploratory machine learning
 Journal of Food Measurement and Characterization
 Om Shrivastava and Nilamadhab Mishra
 School of Computing Science Engineering and Artificial Intelligence, VIT Bhopal University, Kothrikalan, Sehore 466114, Madhya Pradesh, India
@@ -51,3 +51,18 @@ Outputs: endpoints and compatibility reproduce the yield checks. pairs lists fir
 [38] I. Douiri-Bedoui, H. Abdellaoui, R. Alexa, P. Jacolot, C. Druon, F.J. Tessier, J.C. Laguerre, Procedia Food Sci. 1, 805–813 (2011). https://doi.org/10.1016/j.profoo.2011.09.122
 [39] S. Mandliya, J. Majumdar, S. Misra et al., J. Food Meas. Charact. 17, 2881–2891 (2023). https://doi.org/10.1007/s11694-023-01833-8
 [40] S. Kumar, B. Aalbersberg, J. Food Compos. Anal. 19, 311–320 (2006). https://doi.org/10.1016/j.jfca.2005.06.007
+
+MACHINE LEARNING EXTENSION
+Run python ml_analysis.py > ml_results.txt from this folder. The models are exploratory and never use reconstructed cooking yield or any retention-derived feature. The outcome is a reversal of printed concentration and true-retention ranks. See ml_analysis.py for exact preprocessing, fixed hyperparameters and grouping.
+Inputs: Lee.csv, dietz.csv, wu.csv, folate.csv, minerals.csv, spinach.csv. Lee treatment durations transcribed from Table 1 [16] (table conflicts with prose; sensitivity only). Lisciani duration and fresh-mass yield from Table 1 [19] are independent process measurements; dry-matter mass is not inferred from target retention.
+Outputs: lee_duration.csv, mineral_independent_metadata.csv, ml_pair_features_and_labels.csv, ml_predictions.csv, ml_fold_metrics.csv, ml_metrics.csv, ml_mass_balance_diagnostic.csv, ml_results.txt. The audit table contains retention values for verifying the labels only. Do not train on them. The external studies were excluded from Lee fitting; Dietz beta-carotene has one reversal across four pairs. Single-class external sets cannot support AUROC, AP or balanced accuracy. The spinach conditional benchmark is not independent validation because the concentration basis is ambiguous.
+[41] D.R. Roberts et al., Ecography 40, 913–929 (2017). https://doi.org/10.1111/ecog.02881
+[42] T. Saito, M. Rehmsmeier, PLoS ONE 10, e0118432 (2015). https://doi.org/10.1371/journal.pone.0118432
+
+R3 REPRODUCTION
+Install requirements.txt in a clean Python environment, then run:
+python analyse.py > results.txt
+python compare.py > comparison.log
+The second command imports ml_analysis.py and regenerates labels, earlier classifiers and external checks. Its first 25 output lines reproduce ml_results.txt. The newly added models are internal comparisons only. Mineral K is explicitly recoded as potassium in modelling to prevent an external category collision with vitamin K.
+comparison.csv = pooled Table 4. folds.csv = individual held-out vegetables. held_out.csv = predictions, labels, fold-specific thresholds. threshold_by_fold.csv = inner-loop choices. ranges.csv = central 95% resampling ranges and paired differences. bootstrap_weights.csv = multiplicities of each vegetable by draw. ties.csv = excluded source pairs. The 10 clusters represent vegetables within a single source study. Never use label columns or retention-derived variables for prediction.
+Always = agreement. Gap = contrast-only logistic. LR = full logistic. RF = random forest. Extra = extremely randomised trees. Boost = gradient boosting. SVM = radial basis support vector machine. Vote = five-model mean. Nested = mean of Gap and Boost with accuracy-selected threshold in nine inner vegetable folds. Training weights are balanced. No external test was used for selection.

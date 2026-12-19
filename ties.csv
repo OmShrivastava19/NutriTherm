@@ -1,0 +1,14 @@
+study,food,analyte,first,second,dc,dt,untied,reversal,separated
+Lee,Carrot,K,Boiled,Steamed,0.0,15.15,False,False,neither
+Lee,Chard,C,Boiled,Steamed,0.0,0.0,False,False,neither
+Lee,Mallow,alpha,Boiled,Microwaved,0.0,26.92,False,False,neither
+Lee,Potato,K,Boiled,Steamed,0.0,65.18,False,False,T
+Lee,Potato,K,Boiled,Microwaved,0.0,45.84,False,False,T
+Lee,Potato,K,Steamed,Microwaved,0.0,-19.34,False,False,T
+Lee,Zucchini,K,Boiled,Blanched,0.0,-6.69,False,False,neither
+Lisciani,Eggplant,Na,Microwave,Grill,3.0,0.0,False,False,-
+Lisciani,Potato,Mn,Steam,Microwave,-0.02,0.0,False,False,-
+Lisciani,Romanesche zucchini,Fe,Steam,Microwave,0.0,-3.0,False,False,-
+Lisciani,Romanesche zucchini,Mn,Steam,Grill,-0.1,0.0,False,False,-
+Lisciani,Romanesche zucchini,Mn,Microwave,Grill,0.0,3.0,False,False,-
+Lisciani,Romanesche zucchini,Zn,Steam,Microwave,0.0,-2.0,False,False,-

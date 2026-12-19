@@ -1,0 +1,41 @@
+food,method,minutes
+Broccoli,Boil,5
+Broccoli,Blanch,1
+Broccoli,Steam,10
+Broccoli,Microwave,2
+Chard,Boil,5
+Chard,Blanch,1
+Chard,Steam,10
+Chard,Microwave,3
+Mallow,Boil,5
+Mallow,Blanch,1
+Mallow,Steam,10
+Mallow,Microwave,2
+Potato,Boil,20
+Potato,Blanch,5
+Potato,Steam,20
+Potato,Microwave,3
+Sweet potato,Boil,20
+Sweet potato,Blanch,5
+Sweet potato,Steam,20
+Sweet potato,Microwave,3
+Carrot,Boil,12
+Carrot,Blanch,3
+Carrot,Steam,15
+Carrot,Microwave,4
+Crown daisy,Boil,5
+Crown daisy,Blanch,1
+Crown daisy,Steam,10
+Crown daisy,Microwave,1
+Perilla leaf,Boil,5
+Perilla leaf,Blanch,1
+Perilla leaf,Steam,10
+Perilla leaf,Microwave,1
+Spinach,Boil,5
+Spinach,Blanch,1
+Spinach,Steam,10
+Spinach,Microwave,3
+Zucchini,Boil,12
+Zucchini,Blanch,3
+Zucchini,Steam,15
+Zucchini,Microwave,4

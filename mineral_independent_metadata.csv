@@ -1,0 +1,11 @@
+food,method,minutes,fresh_yield
+Romanesche zucchini,Steam,30,0.9
+Romanesche zucchini,Microwave,13,0.8
+Romanesche zucchini,Grill,16,0.4
+Dark green zucchini,Steam,30,0.9
+Dark green zucchini,Microwave,14,0.9
+Dark green zucchini,Grill,20,0.5
+Eggplant,Microwave,16,0.9
+Eggplant,Grill,14,0.6
+Potato,Steam,25,1.0
+Potato,Microwave,20,0.8
